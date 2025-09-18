@@ -1,2 +1,2 @@
-This is my Git practice assignment.
-Adding some extra content for the Git assignment.
+# Git Practice Assignment
+This is my practice repo for learning Git commands.
